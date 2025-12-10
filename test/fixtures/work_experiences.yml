@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  company: MyString
+  role: MyString
+  start_date: MyString
+  end_date: MyString
+  current: false
+
+two:
+  company: MyString
+  role: MyString
+  start_date: MyString
+  end_date: MyString
+  current: false
